@@ -78,5 +78,5 @@ I am interested in internships and entry-level opportunities in:
 📫 Connect With Me
 
 - LinkedIn: https://www.linkedin.com/in/arundas741201/
-- GitHub: https://github.com/shivamdas2001
+- GitHub: https://github.com/arundas2001
 - Email: 
