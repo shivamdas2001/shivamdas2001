@@ -1,16 +1,82 @@
-## Hi there 👋
+Hi, I'm Arun Das 👋
 
-<!--
-**shivamdas2001/shivamdas2001** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+BCA (Hons) Student | Machine Learning | Python | SQL | C
 
-Here are some ideas to get you started:
+I am a BCA (Hons) student specializing in Machine Learning and building my foundation in Python, C, SQL, web technologies, and software development.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy learning through practical projects and continuously improving my programming, problem-solving, and technical skills.
+
+🎓 Education
+
+- BCA (Hons) - Specialization in Machine Learning
+- EIILM Kolkata | Raiganj University
+- 2024–2028 | Pursuing
+
+💻 Technical Skills
+
+Programming
+
+- Python
+- C
+
+Database
+
+- SQL
+
+Web
+
+- HTML
+- CSS
+
+Tools
+
+- Git
+- GitHub
+- Microsoft Excel
+- Microsoft Word
+- Microsoft PowerPoint
+
+Focus
+
+- Machine Learning
+- Python Development
+- SQL
+- Software Development
+
+💼 Professional Experience
+
+ITC Limited - ITC Malur Food Division
+
+Quality Department / Quality Chemist, Packing & Process
+2022–2023 | 12 months
+
+Worked in quality, packing, and process operations within a food manufacturing environment.
+
+🚀 Projects
+
+Projects will be added as I continue building practical applications in Python, Machine Learning, SQL, and Web Development.
+
+🌱 Currently Learning
+
+- Machine Learning
+- Python
+- SQL
+- Data Analysis
+- Software Development
+- Git & GitHub
+
+🎯 Career Interests
+
+I am interested in internships and entry-level opportunities in:
+
+- Machine Learning
+- Python Development
+- Data / Analytics
+- Software Development
+- IT
+
+📫 Connect With Me
+
+- LinkedIn: https://www.linkedin.com/in/arundas741201/
+- GitHub: https://github.com/shivamdas2001
+- Email: 
